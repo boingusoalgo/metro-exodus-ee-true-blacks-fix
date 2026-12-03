@@ -1,6 +1,8 @@
 METRO EXODUS ENHANCED EDITION - TRUE BLACKS FIX
 ================================================
 
+SOURCE CODE (MIT license): https://github.com/boingusoalgo/metro-exodus-ee-true-blacks-fix
+
 WHAT IT DOES
 The game's weather presets add a faint grey-blue "haze" colour over the whole
 image, so black is never truly black. This fix sets the strength of that haze
